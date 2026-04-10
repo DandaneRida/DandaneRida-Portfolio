@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rida Dandane — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ====== NAV ====== -->
+  <nav id="navbar">
+    <div class="nav-logo">RD<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#hero">Accueil</a></li>
+      <li><a href="#about">À propos</a></li>
+      <li><a href="#projects">Projets</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#skills">Compétences</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+  </nav>
+
+  <!-- ====== MOBILE MENU ====== -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#hero" onclick="closeMobileMenu()">Accueil</a></li>
+      <li><a href="#about" onclick="closeMobileMenu()">À propos</a></li>
+      <li><a href="#projects" onclick="closeMobileMenu()">Projets</a></li>
+      <li><a href="#certifications" onclick="closeMobileMenu()">Certifications</a></li>
+      <li><a href="#skills" onclick="closeMobileMenu()">Compétences</a></li>
+      <li><a href="#contact" onclick="closeMobileMenu()">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ====== HERO ====== -->
+  <section id="hero">
+    <div class="hero-bg-shape"></div>
+    <div class="hero-content">
+      <div class="hero-photo-wrap">
+        <!-- 📷 Remplace "photo.jpg" par le nom de ta photo -->
+        <img src="photo.jpg" alt="Rida Dandane" class="hero-photo" onerror="this.src='https://ui-avatars.com/api/?name=Rida+Dandane&size=300&background=1a1a2e&color=e8c96d&font-size=0.4&bold=true'"/>
+        <div class="photo-ring"></div>
+      </div>
+      <div class="hero-text">
+        <p class="hero-greeting reveal">Bonjour, je suis</p>
+        <h1 class="hero-name reveal">Rida <span class="accent">Dandane</span></h1>
+        <p class="hero-role reveal">Élève Ingénieur — Génie Informatique</p>
+        <p class="hero-sub reveal">Ingénierie Logicielle &amp; Systèmes Intelligents · ENSAM Meknès</p>
+        <div class="hero-social reveal">
+          <!-- 🔗 Mets tes vraies URLs LinkedIn et GitHub ici -->
+          <a href="https://www.linkedin.com/in/rida-dandane-308ba2332" target="_blank" class="social-btn"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+          <a href="https://github.com/DandaneRida" target="_blank" class="social-btn ghost"><i class="fab fa-github"></i> GitHub</a>
+          <a href="https://glucitracker-web.vercel.app" target="_blank" class="social-btn ghost"><i class="fas fa-globe"></i> Projet</a>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint"><span></span></div>
+  </section>
+
+  <!-- ====== À PROPOS ====== -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title reveal">À <span class="accent">Propos</span></h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            Passionné par le développement logiciel et les systèmes intelligents, je suis actuellement en cycle ingénieur à l'<strong>ENSAM Meknès</strong>, spécialité <strong>Ingénierie Logicielle et Systèmes Intelligents (ILSI)</strong>.
+          </p>
+          <p>
+            J'aime créer des applications à impact réel — de <em>Glucitracker</em>, un outil pour les diabétiques, à des systèmes de gestion complets. Mon moteur : l'apprentissage continu et l'Open Source.
+          </p>
+          <div class="about-info">
+            <div class="info-item"><i class="fas fa-map-marker-alt"></i> Meknès, Maroc</div>
+            <div class="info-item"><i class="fas fa-envelope"></i> r.dandane@edu.umi.ac.ma</div>
+            <div class="info-item"><i class="fas fa-language"></i> Français · Anglais · Arabe</div>
+            <div class="info-item"><i class="fas fa-graduation-cap"></i> Bac+3 en cours (2026)</div>
+          </div>
+        </div>
+        <div class="about-cards reveal">
+          <div class="stat-card"><span class="stat-num">4+</span><span class="stat-label">Projets réalisés</span></div>
+          <div class="stat-card"><span class="stat-num">5</span><span class="stat-label">Certifications</span></div>
+          <div class="stat-card"><span class="stat-num">3</span><span class="stat-label">Langues</span></div>
+          <div class="stat-card"><span class="stat-num">∞</span><span class="stat-label">Curiosité</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PROJETS ====== -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">Mes <span class="accent">Projets</span></h2>
+      <div class="projects-grid">
+
+        <div class="project-card reveal">
+          <div class="project-icon"><i class="fas fa-heartbeat"></i></div>
+          <h3>Glucitracker</h3>
+          <p>Application web pour les diabétiques : calcul des glucides, doses d'insuline, export de rapports quotidiens pour le suivi médical.</p>
+          <div class="project-tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Vercel</span>
+          </div>
+          <a href="https://glucitracker-web.vercel.app" target="_blank" class="project-link">Voir le projet <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-icon"><i class="fas fa-boxes"></i></div>
+          <h3>Gestion de Stock</h3>
+          <p>Logiciel de gestion d'inventaire en binôme, avec une interface graphique Swing et une base de données relationnelle via JDBC.</p>
+          <div class="project-tags">
+            <span>Java</span><span>JavaFX</span><span>JDBC</span><span>POO</span>
+          </div>
+          <span class="project-link disabled">Projet académique</span>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-icon"><i class="fas fa-project-diagram"></i></div>
+          <h3>Diagramme de Gantt</h3>
+          <p>Modélisation et visualisation de la synchronisation de processus concurrents avec génération automatique de diagrammes interactifs.</p>
+          <div class="project-tags">
+            <span>Python</span><span>Excel VBA</span>
+          </div>
+          <span class="project-link disabled">Projet académique</span>
+        </div>
+
+        <div class="project-card reveal featured">
+          <div class="project-icon"><i class="fas fa-ticket-alt"></i></div>
+          <h3>Smart IT Service Desk <span class="badge">En cours</span></h3>
+          <p>Application web de gestion de tickets IT avec tableau de bord administrateur, statistiques en temps réel — inspiré de Jira et ServiceNow.</p>
+          <div class="project-tags">
+            <span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>JavaScript</span>
+          </div>
+          <span class="project-link disabled">En développement</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CERTIFICATIONS ====== -->
+  <section id="certifications">
+    <div class="container">
+      <h2 class="section-title reveal">Mes <span class="accent">Certifications</span></h2>
+      <p class="section-sub reveal">Cliquez sur une carte pour voir le certificat</p>
+      <div class="certs-grid">
+
+        <div class="cert-card reveal" onclick="openModal('modal-cert1')">
+          <!-- 📷 Remplace "cert1.jpg" par la vraie image de ton certificat -->
+          <div class="cert-preview"><img src="cert1.jpg" alt="HTML CSS JS" onerror="this.parentElement.innerHTML='<div class=cert-placeholder><i class=\'fas fa-certificate\'></i></div>'"/></div>
+          <div class="cert-info">
+            <h4>HTML, CSS &amp; Javascript for Web Developers</h4>
+            <p><i class="fas fa-university"></i> Johns Hopkins University — Coursera</p>
+            <span class="cert-year">2026</span>
+          </div>
+        </div>
+
+        <div class="cert-card reveal" onclick="openModal('modal-cert2')">
+          <div class="cert-preview"><img src="cert2.jpg" alt="Intro to AI" onerror="this.parentElement.innerHTML='<div class=cert-placeholder><i class=\'fas fa-certificate\'></i></div>'"/></div>
+          <div class="cert-info">
+            <h4>Introduction to AI</h4>
+            <p><i class="fab fa-google"></i> Google — Coursera</p>
+            <span class="cert-year">2026</span>
+          </div>
+        </div>
+
+        <div class="cert-card reveal" onclick="openModal('modal-cert3')">
+          <div class="cert-preview"><img src="cert3.jpg" alt="Claude Code" onerror="this.parentElement.innerHTML='<div class=cert-placeholder><i class=\'fas fa-certificate\'></i></div>'"/></div>
+          <div class="cert-info">
+            <h4>Claude Code in Action</h4>
+            <p><i class="fas fa-robot"></i> Anthropic</p>
+            <span class="cert-year">2026</span>
+          </div>
+        </div>
+
+        
+
+        <div class="cert-card reveal" onclick="openModal('modal-cert5')">
+          <div class="cert-preview"><img src="cert5.jpg" alt="Node.js" onerror="this.parentElement.innerHTML='<div class=cert-placeholder><i class=\'fas fa-certificate\'></i></div>'"/></div>
+          <div class="cert-info">
+            <h4>Node.js, Express, MongoDB &amp; More</h4>
+            <p><i class="fab fa-udemy"></i> Jonas Schmedtmann — Udemy</p>
+            <span class="cert-year in-progress">En cours</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== MODALS CERTIFICATIONS ====== -->
+  <div id="modal-cert1" class="modal"><div class="modal-box"><button class="modal-close" onclick="closeModal('modal-cert1')"><i class="fas fa-times"></i></button><img src="cert1.jpg" alt="Certificat 1" onerror="this.src='https://placehold.co/800x560/1a1a2e/e8c96d?text=Certificat+1'"/><p>HTML, CSS &amp; Javascript — Johns Hopkins / Coursera — 2026</p></div></div>
+  <div id="modal-cert2" class="modal"><div class="modal-box"><button class="modal-close" onclick="closeModal('modal-cert2')"><i class="fas fa-times"></i></button><img src="cert2.jpg" alt="Certificat 2" onerror="this.src='https://placehold.co/800x560/1a1a2e/e8c96d?text=Certificat+2'"/><p>Introduction to AI — Google / Coursera — 2026</p></div></div>
+  <div id="modal-cert3" class="modal"><div class="modal-box"><button class="modal-close" onclick="closeModal('modal-cert3')"><i class="fas fa-times"></i></button><img src="cert3.jpg" alt="Certificat 3" onerror="this.src='https://placehold.co/800x560/1a1a2e/e8c96d?text=Certificat+3'"/><p>Claude Code in Action — Anthropic — 2026</p></div></div>
+  <div id="modal-cert4" class="modal"><div class="modal-box"><button class="modal-close" onclick="closeModal('modal-cert4')"><i class="fas fa-times"></i></button><img src="cert4.jpg" alt="Certificat 4" onerror="this.src='https://placehold.co/800x560/1a1a2e/e8c96d?text=Certificat+4'"/><p>Introduction to CSS3 — Johns Hopkins — 2026</p></div></div>
+  <div id="modal-cert5" class="modal"><div class="modal-box"><button class="modal-close" onclick="closeModal('modal-cert5')"><i class="fas fa-times"></i></button><img src="cert5.jpg" alt="Certificat 5" onerror="this.src='https://placehold.co/800x560/1a1a2e/e8c96d?text=Certificat+5'"/><p>Node.js, Express, MongoDB — Udemy — En cours</p></div></div>
+
+  <!-- ====== COMPÉTENCES ====== -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title reveal">Mes <span class="accent">Compétences</span></h2>
+      <div class="skills-grid">
+
+        <div class="skill-group reveal">
+          <h3><i class="fas fa-code"></i> Langages</h3>
+          <div class="skill-bars">
+            <div class="skill-bar"><span>Java</span><div class="bar"><div class="fill" data-w="80"></div></div></div>
+            <div class="skill-bar"><span>JavaScript</span><div class="bar"><div class="fill" data-w="75"></div></div></div>
+            <div class="skill-bar"><span>Python</span><div class="bar"><div class="fill" data-w="70"></div></div></div>
+            <div class="skill-bar"><span>C++</span><div class="bar"><div class="fill" data-w="75"></div></div></div>
+            <div class="skill-bar"><span>SQL</span><div class="bar"><div class="fill" data-w="65"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3><i class="fas fa-globe"></i> Web & Mobile</h3>
+          <div class="skill-bars">
+            <div class="skill-bar"><span>HTML5 / CSS3</span><div class="bar"><div class="fill" data-w="85"></div></div></div>
+            <div class="skill-bar"><span>Node.js / Express</span><div class="bar"><div class="fill" data-w="65"></div></div></div>
+            <div class="skill-bar"><span>MongoDB</span><div class="bar"><div class="fill" data-w="60"></div></div></div>
+            <div class="skill-bar"><span>AJAX</span><div class="bar"><div class="fill" data-w="55"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3><i class="fas fa-tools"></i> Outils & Autres</h3>
+          <div class="skill-bars">
+            <div class="skill-bar"><span>Git</span><div class="bar"><div class="fill" data-w="75"></div></div></div>
+            <div class="skill-bar"><span>Linux</span><div class="bar"><div class="fill" data-w="65"></div></div></div>
+            <div class="skill-bar"><span>Claude Code</span><div class="bar"><div class="fill" data-w="70"></div></div></div>
+            <div class="skill-bar"><span>Excel avancé</span><div class="bar"><div class="fill" data-w="60"></div></div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CONTACT ====== -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Me <span class="accent">Contacter</span></h2>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>Travaillons ensemble !</h3>
+          <p>Ouvert aux opportunités de stage, projets collaboratifs ou simplement pour échanger sur la tech.</p>
+          <div class="contact-links">
+            <a href="mailto:r.dandane@edu.umi.ac.ma"><i class="fas fa-envelope"></i> Mail</a>
+            <!-- 🔗 Remplace par ta vraie URL LinkedIn -->
+            <a href="https://www.linkedin.com/in/rida-dandane-308ba2332" target="_blank"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+            <!-- 🔗 Remplace par ta vraie URL GitHub -->
+            <a href="https://github.com/DandaneRida" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer>
+    <p>Conçu &amp; développé par <span class="accent">Rida Dandane</span> — 2026</p>
+    <div class="footer-social">
+      <a href="https://www.linkedin.com/in/rida-dandane-308ba2332" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://github.com/DandaneRida" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="mailto:r.dandane@edu.umi.ac.ma"><i class="fas fa-envelope"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
